@@ -418,6 +418,18 @@ Decisión del 23 de noviembre de 2026 (Marcos): el alumno tiene cuenta. Esto rea
 - "Ver como" funciona sobre una cuenta de Alumno.
 - Ninguna ruta de escritura sirve a esta cuenta salvo cambiar su contraseña, su tema, cerrar sus sesiones y marcar sus avisos, y las del aula (sección 12): entregar tareas, responder exámenes, publicar en foros y mandar mensajes.
 
+**Requisito de legibilidad de la boleta y uso de plurales:**
+
+- La boleta del alumno debe poder leerse completa en una pantalla de 390 px de ancho, sin desplazamiento horizontal.
+- Los textos deben mostrar correctamente el singular y el plural según la cantidad: 1 materia, 2 materias.
+
+**Comprobación:**
+
+- Abrir Mi boleta con una cuenta de alumno de prueba y simular una pantalla de 390 px de ancho.
+- Verificar que los nombres de las materias, las calificaciones y los demás datos se puedan leer sin mover la pantalla de lado.
+- Revisar casos con una y dos materias para confirmar el uso correcto del singular y del plural.
+
+
 ## 12. Aula: plataforma de clases
 
 Decisión del 23 de noviembre de 2026 (Marcos: "Integra absolutamente todo lo que propones"): además del control escolar, el sistema funciona como plataforma de clases al estilo de Canvas, con tareas, contenido del curso, mensajes, foros, calificación por actividades, rúbricas y exámenes en línea. También se deja listo para el uso diario: correo de verdad, respaldos automáticos y aviso de privacidad. Siguen fuera, por la exclusión de G2: asistencia completa, comunicaciones masivas (correos o anuncios a grupos completos), firma, conexión con la plataforma oficial y cualquier decisión académica automática.
