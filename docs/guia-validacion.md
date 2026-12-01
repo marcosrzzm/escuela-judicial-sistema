@@ -51,3 +51,12 @@ Probado en local sobre una base con la semilla anterior: aplica dos veces sin er
 ## Correo de invitaciones y restablecimiento
 
 Las invitaciones y los enlaces de contraseña salen por Resend. Se agregan al archivo `ej-config.env` del hosting (un nivel arriba de `public_html`): `RESEND_API_KEY` (la llave), `CORREO_REMITENTE` (una dirección verificada en Resend) `SITIO_URL` (la dirección pública del sistema, sin diagonal final), `CORREO_PERMITIDOS` (dominios o direcciones, separados por coma, a los que sí se manda mientras los datos sean ficticios; a los demás no sale nada y la pantalla muestra el enlace) y, si hace falta cambiarlo, `CORREO_TOPE_DIARIO` (50 por omisión). Sin llave o sin `SITIO_URL` no sale ningún correo: la pantalla lo avisa y ofrece la contraseña temporal. En local, sin llave, cada correo queda como archivo en `seguridad/correos-dev/` con su enlace.
+
+## Pruebas CA-15 a CA-20 en palabras sencillas
+
+- **CA-15:** Revisa que un docente nuevo cambie su contraseña temporal antes de usar el sistema, para proteger su cuenta.
+- **CA-16:** Comprueba que los roles personalizados respeten sus permisos, para evitar acciones no autorizadas.
+- **CA-17:** Verifica que la función "Ver como" permita consultar la vista de otro usuario sin modificar información y deje un registro en la bitácora.
+- **CA-18:** Comprueba que un docente no pueda crear usuarios, crear roles ni acceder a la vista de otra cuenta, para proteger la administración del sistema.
+- **CA-19:** Revisa que las cuentas desactivadas pierdan el acceso y que siempre exista una Coordinación activa, para mantener el control del sistema.
+- **CA-20:** Verifica la creación de periodos, materias, grupos y asignaciones, así como la importación de alumnos sin duplicados, para mantener información ordenada y confiable.
