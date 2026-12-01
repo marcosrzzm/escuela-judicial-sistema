@@ -20,6 +20,16 @@ Coordinación es el rol que administra todo dentro del sistema. Ninguna otra cue
 8. Roles personalizados (pestaña Roles): se crean a partir de un rol base y solo pueden tener una parte de sus permisos. Ninguno puede administrar usuarios o roles. No se puede inactivar un rol con cuentas activas.
 9. "Ver como": desde Usuarios, ves el sistema exactamente como lo ve otra cuenta, solo lectura, con una franja que lo avisa. Sirve para resolver dudas de una persona.
 
+### Dar de alta una cuenta y asignarle un rol
+
+1. Entra como Coordinación y abre Usuarios y roles.
+2. Si necesitas un rol personalizado, abre la pestaña Roles, pulsa "Rol nuevo", elige el rol base y marca solo los permisos necesarios. Pulsa "Guardar rol".
+3. Regresa a Usuarios, pulsa "Cuenta nueva", completa el nombre y el correo, selecciona el rol y pulsa "Crear e invitar" o "Crear cuenta", según corresponda.
+4. Si la cuenta es de un auxiliar, asígnale sus grupos desde Usuarios. Si es de un docente, revisa sus asignaciones en Catálogos.
+5. Busca la cuenta activa y pulsa "Ver como" para comprobar que solo tenga acceso a las pantallas y grupos que le corresponden.
+6. Pulsa "Salir de la vista" antes de realizar cambios. En esa vista no se puede guardar información.
+7. Para desactivar una cuenta, pulsa "Editar", selecciona el estado "Inactivo" y guarda los cambios. La cuenta pierde el acceso sin borrar su historial.
+
 ### Catálogos y listas
 
 1. Catálogos: periodos (abrir y cerrar), materias, grupos, asignaciones (grupo, materia y docente) y alumnos. Cambiar el docente de una asignación pide motivo.
