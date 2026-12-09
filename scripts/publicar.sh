@@ -24,6 +24,14 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteRule ^api/index\.php$ - [L]
 RewriteRule ^api(/.*)?$ api/index.php [L]
 
+# Direcciones sin extension: la vieja (.html, .htm, .php) responde 301 a la limpia, conservando la consulta.
+# THE_REQUEST solo mira lo que pidio el navegador, asi la reescritura interna a index.html no hace bucle.
+# La API ya salio arriba (api/ no llega aqui).
+RewriteCond %{THE_REQUEST} \s/(?:\S*/)?index\.(?:html?|php)[?\s]
+RewriteRule ^(.*/)?index\.(?:html?|php)$ /$1 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/\S*\.(?:html?|php)[?\s]
+RewriteRule ^(.+)\.(?:html?|php)$ /$1 [R=301,L]
+
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]

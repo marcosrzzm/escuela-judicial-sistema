@@ -38,7 +38,7 @@ Contraseñas con hash, cookie de sesión `httponly` con `SameSite=Strict` y dura
 
 ## Cómo correrlo en local
 
-`scripts/dev.sh` (requiere `PHP_BIN` y `MYSQL_DIR` en `.env`, copiado de `.env.example`). Verificación: `cd web && npm run lint && npx tsc -b && npm test && npm run build`; `php -l` sobre `api/` y `scripts/`; `node pruebas/aceptacion.mjs` con la API en marcha. Detalle en `AGENTS.md`, sección 7. El flujo de CI está en `.github/workflows/verificar.yml`.
+`scripts/dev.sh` (requiere `PHP_BIN` y `MYSQL_DIR` en `.env`, copiado de `.env.example`). Verificación: `cd web && npm run lint && npx tsc -b && npm test && npm run build`; `php -l` sobre `api/` y `scripts/`; `node pruebas/aceptacion.mjs` con la API en marcha. Direcciones sin extension (.php, .html): `node pruebas/direcciones-limpias.mjs` tras el build (prueba las reglas reales de `scripts/publicar.sh` con Apache local). Detalle en `AGENTS.md`, sección 7. El flujo de CI está en `.github/workflows/verificar.yml`.
 
 ## Riesgos conocidos
 
