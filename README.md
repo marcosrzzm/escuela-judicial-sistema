@@ -24,7 +24,7 @@ Coordinación administra usuarios, roles, invitaciones, restablecimientos, catá
 
 ## Alojamiento
 
-- Hoy: dominio temporal de Hostinger en la cuenta de Elevalia (https://breezy-lawngreen-cassowary-34.hostingersite.com), sin indexar.
+- Hoy: demostración de Elevalia en https://judicial.elevalia.com.mx, con datos ficticios y sin indexar. El temporal de Hostinger se retiró el 10 dic 2026; respaldo final de base y archivos en seguridad/respaldos (2026-12-10-1424.sql y 2026-12-09-breezy-archivos).
 - Interfaz: React 19, Vite, TypeScript y Tailwind 4 en `web/`. API: PHP 8 sin framework, con PDO, en `api/`. `scripts/publicar.sh` arma lo que se sube.
 - Estructura, variables y cabeceras: `docs/entrega/infraestructura.md`. Servicios y titulares: `docs/entrega/inventario-servicios.md`.
 
