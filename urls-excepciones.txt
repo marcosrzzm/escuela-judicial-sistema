@@ -1,0 +1,1 @@
+# Ruta aleatoria real solo en seguridad/ (fuera de git): /m-(aleatorio).php | Migrador de un solo uso de judicial.elevalia.com.mx, protegido por token y sin enlace visible; la regla 301 lo dejaria inalcanzable y no se podria borrar. Se usa solo al publicar y se borra con accion=borrar.

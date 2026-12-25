@@ -24,7 +24,7 @@ Coordinación administra usuarios, roles, invitaciones, restablecimientos, catá
 
 ## Alojamiento
 
-- Hoy: dominio temporal de Hostinger en la cuenta de Elevalia (https://breezy-lawngreen-cassowary-34.hostingersite.com), sin indexar.
+- Hoy: demostración de Elevalia en https://judicial.elevalia.com.mx, con datos ficticios y sin indexar. El temporal de Hostinger se retiró el 10 dic 2026; respaldo final de base y archivos en seguridad/respaldos (2026-12-10-1424.sql y 2026-12-09-breezy-archivos).
 - Interfaz: React 19, Vite, TypeScript y Tailwind 4 en `web/`. API: PHP 8 sin framework, con PDO, en `api/`. `scripts/publicar.sh` arma lo que se sube.
 - Estructura, variables y cabeceras: `docs/entrega/infraestructura.md`. Servicios y titulares: `docs/entrega/inventario-servicios.md`.
 
@@ -38,7 +38,7 @@ Contraseñas con hash, cookie de sesión `httponly` con `SameSite=Strict` y dura
 
 ## Cómo correrlo en local
 
-`scripts/dev.sh` (requiere `PHP_BIN` y `MYSQL_DIR` en `.env`, copiado de `.env.example`). Verificación: `cd web && npm run lint && npx tsc -b && npm test && npm run build`; `php -l` sobre `api/` y `scripts/`; `node pruebas/aceptacion.mjs` con la API en marcha. Detalle en `AGENTS.md`, sección 7. El flujo de CI está en `.github/workflows/verificar.yml`.
+`scripts/dev.sh` (requiere `PHP_BIN` y `MYSQL_DIR` en `.env`, copiado de `.env.example`). Verificación: `cd web && npm run lint && npx tsc -b && npm test && npm run build`; `php -l` sobre `api/` y `scripts/`; `node pruebas/aceptacion.mjs` con la API en marcha. Direcciones sin extension (.php, .html): `node pruebas/direcciones-limpias.mjs` tras el build (prueba las reglas reales de `scripts/publicar.sh` con Apache local). Detalle en `AGENTS.md`, sección 7. El flujo de CI está en `.github/workflows/verificar.yml`.
 
 ## Riesgos conocidos
 

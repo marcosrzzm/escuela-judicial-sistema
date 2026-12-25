@@ -1,6 +1,6 @@
 # Guía de validación · Sistema de continuidad académica
 
-Prototipo con datos ficticios para la validación del 24 al 26 de noviembre de 2026. No hay datos reales de personas. Sitio: https://breezy-lawngreen-cassowary-34.hostingersite.com (temporal, sin indexar). Las contraseñas de cada cuenta se entregan aparte.
+Prototipo con datos ficticios para la validación del 24 al 26 de noviembre de 2026. No hay datos reales de personas. El temporal se retiró el 10 dic 2026; la demostración vive en https://judicial.elevalia.com.mx (sin indexar). Las contraseñas de cada cuenta se entregan aparte.
 
 ## Cuentas
 
